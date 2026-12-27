@@ -1,6 +1,6 @@
 
 <p align="center">      
- <a href="https://suguru-geto.atabook.org/"> AtaBook </a>  ${{\color{#436739} ← ˎˊ˗ask ˗˗here / ata }}$ 
+ <a href="https://suguru-geto.atabook.org/"> AtaBook </a>  ${{\color{#436739} ← ˎˊata }}$ 
  
 <p align="center">
   $$\color{#39604f}\text{.☘︎ ݁˖   ⠀at    ⠀my    ⠀be    ⠀˚｡⋆}$$</summary>
