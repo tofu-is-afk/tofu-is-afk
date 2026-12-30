@@ -1,13 +1,9 @@
+<p align="center">    
+<img width="274" height="360" alt="image" src="https://github.com/user-attachments/assets/5b0aff4d-257e-4c26-a31c-7b537b67a987" />
+
 
 <p align="center">      
- <a href="https://suguru-geto.atabook.org/"> AtaBook </a>  ${{\color{#436739} ← ˎˊata }}$ 
- 
-<p align="center">
-  $$\color{#39604f}\text{.☘︎ ݁˖   ⠀at    ⠀my    ⠀be    ⠀˚｡⋆}$$</summary>
-    $$\color{#2b5658}\text{˚୨୧⋆｡˚   ⠀ do ⠀⠀  ⠀not  ⠀⠀ ⠀ ⠀copy ⠀⠀ ⠀my ⠀⠀ ⠀ponys!❀˖°}$$</summary>
-        $$\color{#234555}\text{๋ ࣭ ⭑   ⠀ask⠀⠀  ⠀for  ⠀⠀ ⠀ ⠀inspo ⠀⠀ ⠀instead!⠀⠀ ♡⸝⸝ }$$</summary>
-        
-
+ <a href="https://suguru-geto.atabook.org/"> AtaBook </a> 
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=316x3ee2a73zalu7xvgh2gde5jxa&redirect=true">
