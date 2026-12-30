@@ -3,7 +3,8 @@
 
 
 <p align="center">      
- <a href="https://suguru-geto.atabook.org/"> AtaBook </a> 
+ <a href="https://suguru-geto.atabook.org/"> AtaBook </a>  <img width="92" height="118" alt="image" src="https://github.com/user-attachments/assets/7a991252-0926-4dda-946b-3395df2db53c" />
+
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=316x3ee2a73zalu7xvgh2gde5jxa&redirect=true">
